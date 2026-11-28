@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15617a"/>
+      <stop offset="1" stop-color="#0a3146"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <g transform="translate(0 300)">
+    <g fill="#0e4457" stroke="#5fb8cf" stroke-width="3">
+      <rect x="120" y="0" width="150" height="320" rx="6"/>
+      <rect x="300" y="-40" width="150" height="360" rx="6"/>
+      <rect x="480" y="-10" width="150" height="330" rx="6"/>
+      <rect x="660" y="-50" width="150" height="370" rx="6"/>
+      <rect x="840" y="-15" width="150" height="335" rx="6"/>
+    </g>
+    <g fill="none" stroke="#8fd3e0" stroke-width="2" opacity=".5">
+      <path d="M135 60 H255 M135 120 H255 M315 20 H435 M315 80 H435 M495 50 H615 M675 10 H795 M855 45 H975"/>
+    </g>
+  </g>
+  <g fill="#7fcfe0" opacity=".9">
+    <path d="M0 540 q75 -46 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 l0 210 H0 Z"/>
+  </g>
+  <g fill="#aee4ef" opacity=".7">
+    <path d="M0 600 q75 -40 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 l0 150 H0 Z"/>
+  </g>
+</svg>

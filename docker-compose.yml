@@ -1,0 +1,52 @@
+# Full stack for news-hub (works with OrbStack or Docker Desktop).
+#
+#   docker compose up --build        # db + backend + frontend, open http://localhost:8093
+#   docker compose up -d db          # just PostgreSQL (for local `mvn spring-boot:run` on postgres profile)
+#   docker compose down              # stop   (add -v to also wipe the DB volume)
+#
+# Host ports are deliberately non-conflicting with the other portfolio apps.
+services:
+  db:
+    image: postgres:16
+    container_name: news-postgres
+    environment:
+      POSTGRES_DB: news_hub
+      POSTGRES_USER: news
+      POSTGRES_PASSWORD: news
+    ports:
+      - "5435:5432"
+    volumes:
+      - news_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U news -d news_hub"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build: ./backend
+    container_name: news-backend
+    environment:
+      SPRING_PROFILES_ACTIVE: postgres
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: news_hub
+      DB_USER: news
+      DB_PASSWORD: news
+      JWT_SECRET: compose-secret-change-me-please-32-bytes-minimum-0123456789
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8084:8084"
+
+  frontend:
+    build: ./frontend
+    container_name: news-frontend
+    depends_on:
+      - backend
+    ports:
+      - "8093:80"
+
+volumes:
+  news_pgdata:

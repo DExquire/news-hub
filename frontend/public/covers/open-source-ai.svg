@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d2160"/>
+      <stop offset="1" stop-color="#171038"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <g stroke="#7c6bf0" stroke-width="2" opacity=".45" fill="none">
+    <path d="M250 180 L560 300 M250 375 L560 300 M250 570 L560 300 M250 180 L560 450 M250 375 L560 450 M250 570 L560 450"/>
+    <path d="M560 300 L870 240 M560 300 L870 510 M560 450 L870 240 M560 450 L870 510"/>
+    <path d="M870 240 L1030 375 M870 510 L1030 375"/>
+  </g>
+  <g fill="#1d1646" stroke="#b7a9f5" stroke-width="3">
+    <circle cx="250" cy="180" r="26"/><circle cx="250" cy="375" r="26"/><circle cx="250" cy="570" r="26"/>
+    <circle cx="560" cy="300" r="32" fill="#4a3aa0"/><circle cx="560" cy="450" r="32" fill="#4a3aa0"/>
+    <circle cx="870" cy="240" r="30" fill="#4a3aa0"/><circle cx="870" cy="510" r="30" fill="#4a3aa0"/>
+    <circle cx="1030" cy="375" r="36" fill="#b7a9f5"/>
+  </g>
+  <text x="1030" y="388" font-family="monospace" font-size="34" font-weight="700" fill="#241a56" text-anchor="middle">&lt;/&gt;</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241b52"/>
+      <stop offset="1" stop-color="#140e33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <g stroke="#5b4bd6" stroke-width="2" opacity=".35">
+    <path d="M0 150 H1200 M0 300 H1200 M0 450 H1200 M0 600 H1200" fill="none"/>
+    <path d="M150 0 V750 M350 0 V750 M550 0 V750 M750 0 V750 M950 0 V750 M1050 0 V750" fill="none"/>
+  </g>
+  <g transform="translate(600 375)">
+    <rect x="-150" y="-150" width="300" height="300" rx="18" fill="#2e2470" stroke="#8b7bf0" stroke-width="3"/>
+    <rect x="-90" y="-90" width="180" height="180" rx="10" fill="#3a2f8f"/>
+    <rect x="-52" y="-52" width="104" height="104" rx="6" fill="#b9aef7"/>
+    <text x="0" y="14" font-family="monospace" font-size="42" font-weight="700" fill="#2e2470" text-anchor="middle">Λ</text>
+    <g stroke="#8b7bf0" stroke-width="7" stroke-linecap="round">
+      <path d="M-150 -90 H-210 M-150 -30 H-210 M-150 30 H-210 M-150 90 H-210"/>
+      <path d="M150 -90 H210 M150 -30 H210 M150 30 H210 M150 90 H210"/>
+      <path d="M-90 -150 V-210 M-30 -150 V-210 M30 -150 V-210 M90 -150 V-210"/>
+      <path d="M-90 150 V210 M-30 150 V210 M30 150 V210 M90 150 V210"/>
+    </g>
+  </g>
+  <g fill="#8b7bf0" opacity=".55">
+    <circle cx="210" cy="620" r="6"/><circle cx="990" cy="150" r="6"/><circle cx="330" cy="150" r="5"/>
+  </g>
+</svg>
